@@ -18,6 +18,12 @@ The room which the doorway above the stairs leads to contains a simple target pu
 
 <img width="932" height="617" alt="image" src="https://github.com/user-attachments/assets/bf2aa8c1-34db-4b06-8acb-3836be2f32c7" />
 
-The final room features a sliding block puzzle where the player must slide ice blocks across the ground in the right order to create a series of steps to climb up to exit. There are small tracks on the ground which limit where the ice blocks can move to prevent the puzzle from being too easy and letting the player access the exit using just one block. There are also a few enemies on the high ground to challenge the player further.
+The final room features a sliding block puzzle where the player must slide ice blocks across the ground in the right order to create a series of steps to climb up to exit. There are small tracks on the ground which limit where the ice blocks can move to prevent the puzzle from being too easy and letting the player access the exit using just one block. There are also a few enemies on the high ground to challenge the player further. There is also a hidden room in here containing health and ammo pickups which can be accessed by moving one of the ice blocks which is against a wall - once again rewarding the player for finding secrets.
 
 <img width="1656" height="806" alt="image" src="https://github.com/user-attachments/assets/c0358198-62fd-4ecf-8f73-2e6743db10cc" />
+
+<img width="1739" height="841" alt="image" src="https://github.com/user-attachments/assets/7bc6bf0e-e02d-4278-b712-2d382d8af5ce" />
+
+The end of the level is still a work in progress, but is not necessary for the playtest so this is not a problem for now. The player will return outside once they reach the exit.
+
+<img width="963" height="824" alt="image" src="https://github.com/user-attachments/assets/14259066-3fe0-4189-9ff1-a860abfd1f2f" />
