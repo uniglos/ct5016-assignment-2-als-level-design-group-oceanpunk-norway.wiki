@@ -14,3 +14,6 @@ Once the player reaches the end of the corridor, they can climb the stairs and e
 
 <img width="1337" height="624" alt="image" src="https://github.com/user-attachments/assets/c7d464e3-819c-48d1-8ae2-0f24fa59e6a7" />
 
+The room which the doorway above the stairs leads to contains a simple target puzzle where the player must shoot 3 targets in order to unlock a door leading to the final room.
+
+<img width="932" height="617" alt="image" src="https://github.com/user-attachments/assets/bf2aa8c1-34db-4b06-8acb-3836be2f32c7" />
