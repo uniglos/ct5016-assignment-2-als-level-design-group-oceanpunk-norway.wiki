@@ -7,3 +7,10 @@ The first room from here is a long corridor containing some enemies watching bel
 <img width="1297" height="651" alt="image" src="https://github.com/user-attachments/assets/02cf1bfc-7598-493a-9bf1-c4a4b8dc3979" />
 
 <img width="1311" height="840" alt="image" src="https://github.com/user-attachments/assets/8dc85cb9-c28d-4d8d-9381-cac2a8b061cf" />
+
+Once the player reaches the end of the corridor, they can climb the stairs and enter the door to the next room. However, there is also a hidden tunnel underneath the stairs which can be accessed by crouching. On the other side of the tunnel lies a small room with health and ammo pickups acting as a reward for the player deciding to explore the level.
+
+<img width="1615" height="797" alt="image" src="https://github.com/user-attachments/assets/61e41f3a-b1df-405f-916d-b258ccac80f8" />
+
+<img width="1337" height="624" alt="image" src="https://github.com/user-attachments/assets/c7d464e3-819c-48d1-8ae2-0f24fa59e6a7" />
+
