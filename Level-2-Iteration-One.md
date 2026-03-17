@@ -17,3 +17,7 @@ Once the player reaches the end of the corridor, they can climb the stairs and e
 The room which the doorway above the stairs leads to contains a simple target puzzle where the player must shoot 3 targets in order to unlock a door leading to the final room.
 
 <img width="932" height="617" alt="image" src="https://github.com/user-attachments/assets/bf2aa8c1-34db-4b06-8acb-3836be2f32c7" />
+
+The final room features a sliding block puzzle where the player must slide ice blocks across the ground in the right order to create a series of steps to climb up to exit. There are small tracks on the ground which limit where the ice blocks can move to prevent the puzzle from being too easy and letting the player access the exit using just one block. There are also a few enemies on the high ground to challenge the player further.
+
+<img width="1656" height="806" alt="image" src="https://github.com/user-attachments/assets/c0358198-62fd-4ecf-8f73-2e6743db10cc" />
