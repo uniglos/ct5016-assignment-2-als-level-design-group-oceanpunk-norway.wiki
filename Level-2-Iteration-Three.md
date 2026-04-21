@@ -1,1 +1,2 @@
-a
+Some players were still getting confused about what they needed to do in the target puzzle, so I added lights above the door which glow when a target has been shot, to reward the player and make them realise they are progressing in the puzzle.
+<img width="715" height="613" alt="image" src="https://github.com/user-attachments/assets/439b1167-b0ac-4a60-b86a-a15e47959761" />
