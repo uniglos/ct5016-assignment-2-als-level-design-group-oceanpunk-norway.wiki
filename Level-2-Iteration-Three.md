@@ -9,3 +9,8 @@ Another change that I made to the target puzzle room was a simple mini-boss who 
 Running out of ammo was another complaint made by players, so I decided to make some more ammo pickups and tripled their model size to make them more visible so that the players don't walk past them without realising.
 
 <img width="1013" height="590" alt="image" src="https://github.com/user-attachments/assets/a12fbbb5-3736-4e89-a0f2-bab426b794eb" />
+
+One large issue pointed out by a player was that the ice block in one of the secret rooms could be pushed completely against the wall, causing a soft lock. I fixed this by simply adding a small wall in front of it so that the player can still push it from any direction, the same solution I used for the final part of the level.
+
+<img width="1009" height="678" alt="image" src="https://github.com/user-attachments/assets/8edc3468-465f-49ea-b486-a4a26f5f0852" />
+ 
