@@ -16,3 +16,10 @@ One large issue pointed out by a player was that the ice block in one of the sec
 
 To solve the issue of players finding enemy encounters too easy, I increased the base damage of all basic enemies from 15 to 20. Now the player will need to be more careful in enemy encounters to avoid being killed.
  
+The number of enemies in the level was quite a controversial topic in the second playtest, with most players saying there is just enough but still a significant percentage thinking there are too many. To combat this, rather than removing any enemies, I added a new room to the side of the first corridor which contains no enemies, but rather a platforming challenge where the player must jump across and avoid moving platforms which I created using a blueprint. If the player falls into the water (implemented using Unreal's water plugin) they will die from colliding with a kill zone volume.
+
+<img width="1219" height="807" alt="image" src="https://github.com/user-attachments/assets/b53e620f-aec3-4f6c-be07-4dc7032e5aa9" />
+
+<img width="768" height="624" alt="image" src="https://github.com/user-attachments/assets/5aca2efa-7be9-471e-a92e-8fa8f7d1597d" />
+
+<img width="600" height="242" alt="image" src="https://github.com/user-attachments/assets/5796d470-9e9d-4135-bfde-621751add71b" />
