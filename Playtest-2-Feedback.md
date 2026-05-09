@@ -11,3 +11,7 @@ Almost all playtesters found the outside door puzzle to not be challenging at al
 Despite players finding the torch puzzle to be rather easy, many found it to be their favourite part of the level. Players also enjoyed the new enemy encounters and sneaking past the first wave of guards.
 
 <img width="838" height="451" alt="image" src="https://github.com/user-attachments/assets/a9f7d07c-d631-475d-893e-412f77f0b63c" />
+
+The most common complaint of the first level is that the puzzles were too easy.
+
+<img width="833" height="454" alt="image" src="https://github.com/user-attachments/assets/488a2824-4776-49a7-8628-7d6fd65315ea" />
