@@ -1,1 +1,1 @@
-a
+Akin to the first playtest, we had 13 playtesters respond to our feedback form. 
