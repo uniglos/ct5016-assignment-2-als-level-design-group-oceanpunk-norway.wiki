@@ -4,6 +4,7 @@
 <img width="771" height="418" alt="Screenshot 2026-05-12 162958" src="https://github.com/user-attachments/assets/c274c0e1-7c36-46c3-abf2-9e1b43c0a5cb" />
 <img width="653" height="400" alt="Screenshot 2026-05-12 163012" src="https://github.com/user-attachments/assets/c92af540-e4c7-4518-9841-e22b2cc9fc4c" />
 <img width="1045" height="453" alt="Screenshot 2026-05-12 163027" src="https://github.com/user-attachments/assets/f3da66a4-f8c8-4d61-b5fc-f081503955cd" />
+<img width="1376" height="776" alt="image" src="https://github.com/user-attachments/assets/47d102de-0aee-49db-a0d0-a9dd4a5eedd8" />
 <img width="796" height="524" alt="Screenshot 2026-05-12 163157" src="https://github.com/user-attachments/assets/635bf912-ce4a-4c8b-8c38-84002dea51df" />
 <img width="540" height="360" alt="Recording2026-05-12163728-ezgif com-optimize" src="https://github.com/user-attachments/assets/90a3deca-a822-424a-9b0b-a48c9ab33043" /> 
 <img width="650" height="360" alt="Recording2026-05-12163510-ezgif com-optimize" src="https://github.com/user-attachments/assets/fca35549-989c-429d-a63e-db3fd5ab5976" />
