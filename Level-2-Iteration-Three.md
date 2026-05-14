@@ -23,3 +23,5 @@ The number of enemies in the level was quite a controversial topic in the second
 <img width="768" height="624" alt="image" src="https://github.com/user-attachments/assets/5aca2efa-7be9-471e-a92e-8fa8f7d1597d" />
 
 <img width="600" height="242" alt="image" src="https://github.com/user-attachments/assets/5796d470-9e9d-4135-bfde-621751add71b" />
+
+I then added materials and made some smaller changes to the geometry to add more detail to the level and reinforce its' viking theme such as windows with a cross pattern of wood showing the ice outside and wooden fences acting as railings on the high ground.
