@@ -1,3 +1,8 @@
+Before starting work on my level, I created a floor plan of each room and how they are connected.
+
+<img width="789" height="765" alt="level2" src="https://github.com/user-attachments/assets/9ab070ca-93c4-4b32-a021-0f0bd66f8c1f" />
+
+
 Level 2 starts in a small room with a pistol and ammo pickup which is connected to the room that is entered at the end of the first level.
 
 <img width="1299" height="639" alt="image" src="https://github.com/user-attachments/assets/ee62727f-13cd-4571-b13b-10156fcd29c1" />
