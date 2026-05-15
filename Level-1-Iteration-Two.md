@@ -22,10 +22,17 @@ I gave the guards patrol routes to improve their challenge.
 
 <img width="540" height="360" alt="Recording2026-05-12163728-ezgif com-optimize" src="https://github.com/user-attachments/assets/90a3deca-a822-424a-9b0b-a48c9ab33043" /> 
 <img width="650" height="360" alt="Recording2026-05-12163510-ezgif com-optimize" src="https://github.com/user-attachments/assets/fca35549-989c-429d-a63e-db3fd5ab5976" />
+
+I improved the blueprints for the puzzle elements so their models can be asigned and updated in the editor.
+
 <img width="1037" height="434" alt="Screenshot 2026-05-12 163807" src="https://github.com/user-attachments/assets/88fb4815-2201-4918-b6b2-8e74eb55ba47" />
 <img width="581" height="132" alt="Screenshot 2026-05-12 163858" src="https://github.com/user-attachments/assets/050020fa-8904-46e3-b798-28ece102c633" />
+
+I also added variables for the level transition and light material.
 <img width="970" height="287" alt="Screenshot 2026-05-12 164014" src="https://github.com/user-attachments/assets/91fca9f9-e97c-4f70-a48a-bba6a7707439" />
-<img width="632" height="343" alt="Screenshot 2026-05-12 164027" src="https://github.com/user-attachments/assets/3200fdab-2bad-4a10-943a-c22be56c1bc1" />
 <img width="610" height="351" alt="Screenshot 2026-05-12 164034" src="https://github.com/user-attachments/assets/155d7165-c2f3-4620-bbdb-1963a378d386" />
+
+Finally the blueprints for the torch puzzle element. There's a trigger added on the built in torch that triggers a function I put on the puzzle elements which light and set the element as activated.
+
 <img width="877" height="524" alt="Screenshot 2026-05-12 164117" src="https://github.com/user-attachments/assets/c0800a38-9b1c-41ac-8f78-08760bf665e3" />
 <img width="1005" height="272" alt="Screenshot 2026-05-12 164312" src="https://github.com/user-attachments/assets/5bed9c1c-1b2c-45a3-942e-0efac60fe2a1" />
