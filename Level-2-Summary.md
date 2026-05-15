@@ -1,1 +1,3 @@
-WIP
+In summary, I have been able to create an enjoyable experience for players by listening to feedback and building upon my level in response to it.
+
+Difficulty was the most interesting evolution of my level, as I had to carefully gauge how challenging my level was based on the feedback I received in the playtests. The level was initially rather easy, with few enemy encounters and an easily navigable and straightforward flow between rooms, but gradually added more enemies and made the level more complex and gave it more room for exploration to enhance the difficulty of the level and give players a satisfying challenge.
