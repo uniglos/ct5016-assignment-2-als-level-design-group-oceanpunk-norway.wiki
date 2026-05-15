@@ -36,10 +36,6 @@ Players found that the target puzzle of the second level was not challenging at 
 
 <img width="739" height="279" alt="image" src="https://github.com/user-attachments/assets/28bf920e-059e-42b2-a390-ebea38aa88b6" />
 
-The vast majority of players also found that the number of enemy encounters in the second level was too low.
-
-<img width="739" height="279" alt="image" src="https://github.com/user-attachments/assets/87215536-23a9-43d8-9a82-c53383119f4e" />
-
 Extra comments included making the target puzzle room more interesting and have combat areas being able to be snuck past.
 
 <img width="754" height="237" alt="image" src="https://github.com/user-attachments/assets/cf042d62-82bf-45b7-b562-9fba16412426" />
