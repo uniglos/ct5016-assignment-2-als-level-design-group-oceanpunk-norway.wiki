@@ -24,6 +24,10 @@ The number of enemies in the level was quite a controversial topic in the second
 
 <img width="600" height="242" alt="image" src="https://github.com/user-attachments/assets/5796d470-9e9d-4135-bfde-621751add71b" />
 
-Finally, I added materials and made some smaller changes to the geometry as well as some barrel models to add more detail to the level and reinforce its' viking and naval theme such as windows with a cross pattern of wood showing the ice outside, wooden fences acting as railings on the high ground and metal rings around the wood pillars to give it the style of a ship's mast. I also positioned the barrels in the first room of the level in such a way that they can be used to climb on, offering the player with another way of getting to the high ground.
+Then, I added materials and made some smaller changes to the geometry as well as some barrel models to add more detail to the level and reinforce its' viking and naval theme such as windows with a cross pattern of wood showing the ice outside, wooden fences acting as railings on the high ground and metal rings around the wood pillars to give it the style of a ship's mast. I also positioned the barrels in the first room of the level in such a way that they can be used to climb on, offering the player with another way of getting to the high ground.
 
 <img width="878" height="768" alt="image" src="https://github.com/user-attachments/assets/2a4c9e0c-1fcc-4bde-937e-bd75ca7a55b2" />
+
+Finally, I closed the level off by having the player meet with their brother, frozen in ice at the end of the level, indicating to the player that the mission is complete.
+
+<img width="739" height="626" alt="image" src="https://github.com/user-attachments/assets/74bdd352-2e44-4af0-a813-d3b48df5d8dc" />
