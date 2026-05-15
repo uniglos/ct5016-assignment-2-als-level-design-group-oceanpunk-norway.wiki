@@ -1,8 +1,13 @@
-(WIP)
-
+To respond to feedback saying my combat section is too simple and easy to run past, I updated it with more enemies and obstacles.
 <img width="952" height="522" alt="Screenshot 2026-05-12 162946" src="https://github.com/user-attachments/assets/23e8a65e-e8ba-4dcd-ade1-d2f256d80c5c" />
+
+The exit is much better guarded to encourage using the side exit.
 <img width="771" height="418" alt="Screenshot 2026-05-12 162958" src="https://github.com/user-attachments/assets/c274c0e1-7c36-46c3-abf2-9e1b43c0a5cb" />
+
+The two outside puzzles are now unique, the target puzzle uses a target model from the fab store to make it clear what the player should do.
 <img width="653" height="400" alt="Screenshot 2026-05-12 163012" src="https://github.com/user-attachments/assets/c92af540-e4c7-4518-9841-e22b2cc9fc4c" />
+
+The other puzzle Is completed by lighting a torch. The surrounding torches are to demonstrate what to do.
 <img width="1045" height="453" alt="Screenshot 2026-05-12 163027" src="https://github.com/user-attachments/assets/f3da66a4-f8c8-4d61-b5fc-f081503955cd" />
 <img width="1376" height="776" alt="image" src="https://github.com/user-attachments/assets/47d102de-0aee-49db-a0d0-a9dd4a5eedd8" />
 <img width="796" height="524" alt="Screenshot 2026-05-12 163157" src="https://github.com/user-attachments/assets/635bf912-ce4a-4c8b-8c38-84002dea51df" />
